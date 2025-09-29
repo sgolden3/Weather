@@ -30,8 +30,6 @@ Provide a short and concise overview of the project. Mention the problem it solv
 
 - **Source:** "C:\Users\sydne\Documents\MS Data Science\Fall 2025\DATA 5100\Weather\Data\nola_rain.csv"
 - "C:\Users\sydne\Documents\MS Data Science\Fall "C:\Users\sydne\Documents\MS Data Science\Fall 2025\DATA 5100\Weather\Data\stl_rain.csv"
-- 
-- 
 - **Description:** Brief overview of the dataset features, size, and format
 - **License:** (if applicable)
 
