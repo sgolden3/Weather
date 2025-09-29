@@ -1,0 +1,68 @@
+# Precipitation Level Comparision Between New Orleans and Seattle
+
+> This project aims to measure precipitation levels in the cities of New Oreleans and Seattle, and compare them to see what city has the highest precipitation level.
+
+---
+
+## Project Overview
+
+Provide a short and concise overview of the project. Mention the problem it solves, the data used, and the key outcomes or findings.
+
+- **Objective:** Clearly state the main goal of the project.
+- **Domain:** (e.g., Healthcare, Finance, E-commerce, etc.)
+- **Key Techniques:** (e.g., Regression, Classification, Clustering, NLP, Time Series)
+
+---
+
+## Project Structure
+
+```
+├── data/                 # Raw and processed data
+├── code/                 # Jupyter notebooks and Python scripts
+├── reports/              # Generated reports and visualizations
+├── requirements.txt      # Dependencies
+└── README.md             # Project documentation
+```
+
+---
+
+## Data
+
+- **Source:** "C:\Users\sydne\Documents\MS Data Science\Fall 2025\DATA 5100\Weather\Data\nola_rain.csv"
+- "C:\Users\sydne\Documents\MS Data Science\Fall "C:\Users\sydne\Documents\MS Data Science\Fall 2025\DATA 5100\Weather\Data\stl_rain.csv"
+- 
+- 
+- **Description:** Brief overview of the dataset features, size, and format
+- **License:** (if applicable)
+
+---
+
+## Analysis
+
+Describe the notebooks and/or scripts used to perform the analysis. Specify the order in which the code should be run to reproduce the results.
+
+---
+
+## Results
+
+Include a short discussion of the findings and what they imply.
+
+---
+
+## Authors
+
+- Your Name - [@yourhandle](https://github.com/yourhandle)
+
+---
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+---
+
+## Acknowledgements
+
+- Tools/libraries used
+- Tutorials or papers referenced
+- Inspiration or collaborators
