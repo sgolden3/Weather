@@ -6,11 +6,11 @@
 
 ## Project Overview
 
-Provide a short and concise overview of the project. Mention the problem it solves, the data used, and the key outcomes or findings.
+The project at hand aims to answer the question of whether it rains more in the city of Seattle or New Orleans. Each city’s data consisted of precipitation levels from the beginning of 2018 to the end of 2022.  The raw data was downloaded from NOAA's Climate Data Online Search. Key findings include New Orleans having more consistent days of rain than Seattle.
 
-- **Objective:** Clearly state the main goal of the project.
-- **Domain:** (e.g., Healthcare, Finance, E-commerce, etc.)
-- **Key Techniques:** (e.g., Regression, Classification, Clustering, NLP, Time Series)
+- **Objective:** To answer whether it rains more in the city of Seattle or New Orleans.
+- **Domain:** (Climate Analysis)
+- **Key Techniques:** (Box plots, bar plots)
 
 ---
 
@@ -30,21 +30,20 @@ Provide a short and concise overview of the project. Mention the problem it solv
 
 - **Source:** "C:\Users\sydne\Documents\MS Data Science\Fall 2025\DATA 5100\Weather\Data\nola_rain.csv"
 - "C:\Users\sydne\Documents\MS Data Science\Fall "C:\Users\sydne\Documents\MS Data Science\Fall 2025\DATA 5100\Weather\Data\stl_rain.csv"
-- **Description:** Brief overview of the dataset features, size, and format
-- **License:** (if applicable)
+- **Description:** Important details of the data set include precipitation levels, dates and stations in each city.
+- **License:** (None)
 
 ---
 
 ## Analysis
 
-Describe the notebooks and/or scripts used to perform the analysis. Specify the order in which the code should be run to reproduce the results.
+To properly assess the precipitation levels in each city, the data was first cleaned and refined to keep consistency. Initial analysis began with the creation of line plots comparing precipitation levels by date for each city. After the data of the two cities were joined, box and bar plots were constructed, allowing for the results to be easily visualized and interpreted. 
 
 ---
 
 ## Results
 
-Include a short discussion of the findings and what they imply.
-
+Answering the question “which city rains more” is not straight forward and contains many nuances. Different factors such as days with precipitation, months of the year and proportions must be taken into account to settle on a well-rounded answer. By just looking at the first plot, one would assume that it rains more overall in Seattle by a slightly higher amount than New Orleans. Further analysis concludes that although the two cities have similar precipitation patterns by season, New Orleans consistently has more days with precipitation. Seattle might be known for a more consistent amount of rain as opposed to New Orleans, but analysis in this study proves the contrary.
 ---
 
 ## Authors
