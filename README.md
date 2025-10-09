@@ -1,6 +1,6 @@
 # Precipitation Level Comparision Between New Orleans and Seattle
 
-> This project aims to measure precipitation levels in the cities of New Oreleans and Seattle, and compare them to see what city has the highest precipitation level.
+> This project aims to measure precipitation levels in the cities of New Orleans and Seattle, and compare them to see what city has the highest precipitation level.
 
 ---
 
@@ -49,7 +49,7 @@ Include a short discussion of the findings and what they imply.
 
 ## Authors
 
-- Your Name - [@yourhandle](https://github.com/yourhandle)
+- Your Name - [sgolden3](https://github.com/sgolden3)
 
 ---
 
