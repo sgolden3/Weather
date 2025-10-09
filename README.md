@@ -30,6 +30,8 @@ The project at hand aims to answer the question of whether it rains more in the 
 
 - **Source:** "C:\Users\sydne\Documents\MS Data Science\Fall 2025\DATA 5100\Weather\Data\nola_rain.csv"
 - "C:\Users\sydne\Documents\MS Data Science\Fall "C:\Users\sydne\Documents\MS Data Science\Fall 2025\DATA 5100\Weather\Data\stl_rain.csv"
+- 'clean_seattle_nola_weather.csv'
+
 - **Description:** Important details of the data set include precipitation levels, dates and stations in each city.
 - **License:** (None)
 
@@ -37,7 +39,7 @@ The project at hand aims to answer the question of whether it rains more in the 
 
 ## Analysis
 
-To properly assess the precipitation levels in each city, the data was first cleaned and refined to keep consistency. Initial analysis began with the creation of line plots comparing precipitation levels by date for each city. After the data of the two cities were joined, box and bar plots were constructed, allowing for the results to be easily visualized and interpreted. 
+See Seattle vs. Nola Weather project for the file for data analysis. To properly assess the precipitation levels in each city, the data was first cleaned and refined to keep consistency. Initial analysis began with the creation of line plots comparing precipitation levels by date for each city. After the data of the two cities were joined, box and bar plots were constructed, allowing for the results to be easily visualized and interpreted. 
 
 ---
 
